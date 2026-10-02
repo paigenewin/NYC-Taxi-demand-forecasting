@@ -1,0 +1,7 @@
+.DS_Store
+
+# Raw taxi data downloaded separately
+data/raw/taxi/
+
+# Ignore uncompressed flight files
+data/raw/flights/*.csv
